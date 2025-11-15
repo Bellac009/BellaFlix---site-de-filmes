@@ -1,0 +1,75 @@
+#usuario{
+    background-color:transparent;
+    border-radius: 20px;
+    color: aliceblue;
+    height: 25px;
+    width: 500px;
+}
+#senha{
+    background-color:transparent;
+    border-radius: 100px;
+    color: aliceblue;
+    height: 25px;
+    width: 500px;
+
+}
+body{
+    background-color: black;
+    margin: 0;
+    top: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+h1{
+    color: aliceblue;
+}
+label{
+    color: aliceblue;
+}
+#login-container{
+    margin: 0 auto;
+    align-items: center;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+    display: flex;
+    height: auto;
+    border-radius: 20px;
+    border: solid;
+    border-color: aliceblue;
+    background-color: transparent;
+    width: 900px;
+    height: 300px;
+    text-align: center;
+    flex-direction: column;
+    justify-content: center;
+}
+button{
+    background-color:#7C93E1;
+    border-radius: 5px;
+    width: 50%;
+    padding: 10px;
+    color: white;
+    border: none;
+    cursor: pointer;
+
+}
+input[type="email"], input[type="password"]{
+    background: #333;
+    color: white;
+    margin-bottom: 25px;
+}
+button:hover{
+    background-color: #445898;
+}
+.error{
+    color: red;
+    font-size: 14px;
+    text-align: center;
+}
+.success{
+    color: limegreen;
+    font-size: 14px;
+    text-align: center;
+}

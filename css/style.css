@@ -1,0 +1,228 @@
+body {
+    background-color: black;
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+    color: white;
+    opacity: 0;
+    transition: opacity 0.6s ease;
+}
+
+
+body.loaded {
+  opacity: 1;
+}
+
+
+h1 {
+    color: aliceblue;
+    padding: 1%;
+    font-family: "Poppins", sans-serif;
+}
+
+a {
+    color: #7C93E1;
+    text-decoration: none;
+}
+
+input {
+    background-color: transparent;
+    border-radius: 100px;
+    width: 1000px;
+    height: 50px;
+    color: aliceblue;
+}
+
+h3 {
+    color: aliceblue;
+    font-family: "Poppins", sans-serif;
+    padding: 10px;
+    height: 10px;
+    margin-top: -2px;
+    align-items: center;
+    text-align: center;
+}
+
+.filme-destaque {
+    position: relative;
+    background: url('/img/Interstellar.jpeg') center/cover no-repeat;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.filme-destaque .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+}
+
+.conteudo {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    z-index: 1;
+    padding: 0 40px;
+}
+
+.capa {
+    width: 220px;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.8);
+}
+
+.info {
+    max-width: 500px;
+}
+
+.info h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.info .genero {
+    opacity: 0.8;
+    margin-bottom: 15px;
+}
+
+.info .descricao {
+    opacity: 0.9;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+.botoes button {
+    margin-right: 10px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 25px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.assistir {
+    background: #7C93E1;
+    color: white;
+}
+
+.assistir:hover {
+    background: #475fad;
+}
+
+.mais {
+    background: transparent;
+    border: 2px solid white;
+    color: white;
+}
+
+.mais:hover {
+    background: white;
+    color: black;
+}
+
+button {
+    background-color: transparent;
+    border-radius: 100px;
+    height: 50px;
+}
+
+img {
+    align-items: center;
+    justify-content: space-around;
+}
+
+footer {
+    text-align: center;
+    color: white;
+    margin-top: 40px;
+    padding: 20px;
+    background: rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(8px);
+}
+
+.galeria {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 50px;
+}
+
+.item {
+    text-align: center;
+    color: white;
+    font-size: 16px;
+}
+
+.item img {
+    border-radius: 10px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.item img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.2);
+}
+
+h1 {
+    color: white;
+    text-align: center;
+    margin: 40px 0 20px;
+    font-size: 28px;
+}
+
+button.favoritar {
+    background: transparent;
+    border: none;
+    color: yellow;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 50px;
+    background: rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(10px);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+header .logo {
+    height: 60px;
+}
+
+header ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+    justify-content: center;
+    flex: 1;
+}
+
+header ul li {
+    color: white;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+header ul li:hover {
+    color: #7C93E1;
+    transform: scale(1.1);
+}
+
+

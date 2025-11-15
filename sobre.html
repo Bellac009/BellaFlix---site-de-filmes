@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sobre mim</title>
+    <link rel="icon" type="image/png" href="img/Group 1 (5).png">
+    <link rel="stylesheet" href="css/style5.css" />
+  </head>
+
+  <body>
+    <header>
+      <div class="logo">
+        <a href="index.html"><img src="/img/Group 1 (5).png" alt="Logo" /></a>
+      </div>
+      <ul>
+        <li><a href="#curio">Curiosidades</a></li>
+        <li><a href="#lv">Lugares Visitados</a></li>
+        <li><a href="#ld">Lugares Desejados</a></li>
+      </ul>
+    </header>
+
+    <section class="intro">
+      <h1>Sobre mim</h1>
+      <div class="intro-content">
+        <img src="/img/fotoPerfil.jpg" alt="Foto Pessoal" />
+        <p>
+          Sempre fui muito tímida, ao ponto de ter dificuldade de fazer
+          amizades. Precisei fazer um tempinho de terapia, mas agora posso dizer
+          que melhorei bastante. No começo sou meio introvertida, mas juro que
+          me solto muito depois, nem pareço a mesma pessoa <br /><br />
+
+          Me considero uma pessoa muito ouvinte e observadora. Sempre estou
+          disposta a ajudar quem precisar e aprender também!<br /><br />
+
+          Comecei a me interessar por tecnologia ano passado, quando percebi que
+          humanas não fazia meu estilo. Desde então, estou adorando essa área!
+          
+        </p>
+      </div>
+    </section>
+
+    <section id="curio" class="secao">
+      <h1>Curiosidades</h1>
+      <ol type="a">
+        <li>Sou amassada</li>
+        <li>Sou míope, mas não uso óculos</li>
+        <li>Adoro comédias românticas</li>
+        <li>Sou formiguinha </li>
+        <li>Adoro esportes, mas sou péssima em tudo </li>
+        <li>Amo ir à academia</li>
+      </ol>
+    </section>
+
+    <section id="lv" class="secao">
+      <h1>Lugares que já conheci</h1>
+      <div class="cards">
+        <div class="card">
+          <img src="img/bahia.jpeg" alt="Bahia" />
+          <h2>Bahia</h2>
+        </div>
+        <div class="card">
+          <img
+            src="img/Pontal do Atalaia, Arraial do Cabo, Brazil.jpeg"
+            alt="Rio de Janeiro"
+          />
+          <h2>Rio de Janeiro</h2>
+        </div>
+        <div class="card">
+          <img src="img/ubatuba.jpeg" alt="Ubatuba" />
+          <h2>Ubatuba</h2>
+        </div>
+      </div>
+    </section>
+
+    <section id="ld" class="secao">
+      <h1>Lugares que quero conhecer</h1>
+      <div class="cards">
+        <div class="card">
+          <img src="img/Santorini.jpeg" alt="Grécia" />
+          <h2>Grécia</h2>
+        </div>
+        <div class="card">
+          <img src="img/CN Tower - Toronto.jpeg" alt="Canadá" />
+          <h2>Canadá</h2>
+        </div>
+        <div class="card">
+          <img src="img/italia.jpeg" alt="Itália" />
+          <h2>Itália</h2>
+        </div>
+        <div class="card">
+          <img src="img/Eiffel Tower, Paris.jpeg" alt="França" />
+          <h2>França</h2>
+        </div>
+        <div class="card">
+          <img src="img/CANCÚN (MÉXICO).jpeg" alt="México" />
+          <h2>México</h2>
+        </div>
+      </div>
+    </section>
+    <script>
+      
+      window.addEventListener("load", () => {
+        document.body.classList.add("loaded");
+      });
+
+      
+      document.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", (e) => {
+          const href = link.getAttribute("href");
+          if (!href || href.startsWith("#") || link.target === "_blank") return;
+
+          e.preventDefault();
+          document.body.classList.remove("loaded");
+          setTimeout(() => {
+            window.location.href = href;
+          }, 400);
+        });
+      });
+    </script>
+  </body>
+</html>

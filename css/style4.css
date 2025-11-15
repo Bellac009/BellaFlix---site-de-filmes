@@ -1,0 +1,34 @@
+body{
+    margin: 0;
+    top: 0;
+    padding: 0;
+    background-color: black;
+
+}
+header{
+    padding: 1%;
+}
+#Ponyo{
+    width: 300px;
+    height: auto;
+    margin-right: 20px;
+}
+#texto{
+    color: aliceblue;
+    font-family: "Poppins", sans-serif;
+}
+#divona {
+    display: flex;
+    align-items: flex-start;
+    width: 90%;
+    margin: 40px;
+
+}
+button{
+    background-color:#7C93E1;
+    border-radius: 100px;
+    width: 100px;
+}
+a{
+    color: black;
+}
